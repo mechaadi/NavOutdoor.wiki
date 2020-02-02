@@ -19,4 +19,3 @@ According to the Department for Promotion of Industry and Internal Trade (DPIIT)
 
 ## Total Number of Charter Flights to Goa (During peak season)
 ![](http://www.expandortravel.com/wp-content/uploads/2018/03/5.png)
-![](http://www.expandortravel.com/wp-content/uploads/2018/03/5.png)
