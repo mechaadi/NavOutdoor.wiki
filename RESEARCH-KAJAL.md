@@ -31,13 +31,14 @@ Ilha Grande popularly known as the Grande island Or Bat Island, it is one of the
 Dudhsagar Falls (literally Sea of Milk) is a four-tiered waterfall located on the Mandovi River in the Indian state of Goa. The falls is located in the Bhagwan Mahaveer Sanctuary and Mollem National Park among the Western Ghats.<br>
 * It especially suited for camping near the dudhsagar waterfall as the flow is just right for sighting, exploration and accessibility to the base unlike in monsoons.<br>
 * Post the trek, camping in the jungle with the flowing streams providing background music will help you de-stress.<br> 
-5. ***FORT AQUADA: THE GRAND OLD FORT***
+5. ***FORT AQUADA: THE GRAND OLD FORT***<br>
 The Aguada fort is a monument to Portuguese construction and engineering. Although parts of it have fallen to the ravages of time, much of it is intact and it remains the best preserved Portuguese fort in India today.<br>
 * It once defended the Portuguese stronghold against Dutch and Maratha invaders.<br>
 * The Aguada fort also numbers among its splendours a four storeyed lighthouse.<br>
 * It once used oil lamps to emit a beacon of light once every seven minutes, which was later upgraded to emit light every 30 seconds.<br>
 * Part of the fort has been converted into the Aguada Jail, this is one of the largest jails in Goa.<br>
 6. ***BOM JESUS BASILICA CHURCH***<br>
+The Basilica of Bom Jesus church is one of a kind in India and is known for its exemplary baroque architecture.
 * Basilica of Bom Jesus in Goa is as old as 400 years.<br>
 * This impressive church in Old Goa is one of the UNESCO World heritage sites of India.<br>
 * This is a heavily adorned and ornamental form of architecture, making the church a visual treat.<br>
