@@ -69,3 +69,15 @@ Cabo de Rama Fort is a less visited place in Goa, but just because it is less vi
 
 ## 22. Dr Salim Ali Bird Sanctuary
 Do you know that Dr Salim Ali Bird Sanctuary is the only bird sanctuary here? Now, since it’s the only one, you should definitely go and visit it. It is the home to so many different species of birds. Plus you can enjoy a nice and pleasant boat ride too.
+
+
+## 23. Naval Aviation Museum
+The Naval Aviation Museum is at Dabolim in Vasco da Gama, simply behind the worldwide airplane terminal. This is the main Naval Aviation Museum in India and one of a kind in Asia.
+
+There is both an indoor and outside segment with displays that incorporate bombs, rockets, air ship, parachutes, defensive apparatuses, deadly implements, outfits of pilots and more.
+
+## 24. Pandava Caves
+The Pandava Caves are the caves that the Pandavas are said to have resided in when they were exiled in the 6-century as per the Hindu epic Mahabharata. The caverns have five compartments and, there is a little symbol of Hindu God in the centre. The individuals, who visit Pandava Caves, additionally visit the Arvalem cascades and the recreation centre near to the caverns. There is a little lake at the base of the cascade
+
+##25. Ashwen Beach
+If you are looking for a quiet beach then Ashwen Beach is just for you. This one is less swarmed and more tranquil. There are a couple of eateries situated along the coastline. In the event that you are searching for such confined beaches, Arossim is another beach for you.
