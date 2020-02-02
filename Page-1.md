@@ -1,4 +1,4 @@
-
+## 
 ![](https://www.ibef.org/uploads/states/Goa1-sep-2019.jpg)
 ![](https://www.ibef.org/uploads/states/Goa2-sep-2019.jpg) 
 
@@ -17,5 +17,11 @@ According to the Department for Promotion of Industry and Internal Trade (DPIIT)
 ![](http://www.expandortravel.com/wp-content/uploads/2018/03/1.png)
 ![](http://www.expandortravel.com/wp-content/uploads/2018/03/6.png)
 
+## Tourists Arrival by Charter Flights (During Season – October to May)
+http://www.expandortravel.com/wp-content/uploads/2018/03/4.png
+
+
 ## Total Number of Charter Flights to Goa (During peak season)
 ![](http://www.expandortravel.com/wp-content/uploads/2018/03/5.png)
+
+
