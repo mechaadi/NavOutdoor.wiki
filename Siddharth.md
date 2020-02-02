@@ -2,7 +2,7 @@
 
 Goa, when seen on the maps, might look like a tiny dot, but once you visit here you realize that it is much larger than just a small city. Goa is famous for its beaches and party life but there are a few who loves to visit Goa for its serenity and calm environment. This state has historic temples and some of the most famous churches in India.
 
-Once you are here you will see that there are so many things to see and experience in Goa. Nightlife is for sure fun but the day life is equally mesmerizing. I have curated a list of 10 best Goa tourism places for you that you can visit to have a relaxing and breath-taking experience.
+Once you are here you will see that there are so many things to see and experience in Goa. Nightlife is for sure fun but the day life is equally mesmerizing. I have curated a list of 25 best Goa tourism places for you that you can visit to have a relaxing and breath-taking experience.
 
 ## 1. Fort Agauda
 Fort Agauda was built in the year 1612 and is considered to be one of the most favourite tourist attractions in Goa. Situated in North Goa, Fort Agauda welcomes a lot of visitors every year. Once you are here you will be overwhelmed by the scenic beauty. You have Tak Village hotel on the one side, whereas on the other hand, you will see the Mandovi River. As the cool and pleasant breeze starts blowing, one tends to forget everything about their worries.
@@ -33,3 +33,39 @@ Morjim beach is in North Goa and is ideal for couples. You will see many pairs o
 
 ## 10. Se Cathedral
 Se Cathedral is said to be one of the biggest churches in entire Asia. The Tuscan architectural style of this church was built in 1562. The Sino de Ouro which is the Golden Bell is the largest bell, Church bell to be precise in Asia.
+
+## 11. Palolem Beach
+At Palolem beach, you can do many things. You can sit in a shack and relax or you can go for a night party. The choice is yours. Palolem beach is full of palm trees. You will surely enjoy here.
+
+## 12. Goa Chitra
+Goa is not only about partying but also about its culture. You can visit Goa Chitra to know more about Goa. The displays that you will see are from the famous writer Victor Hugo’s personal collection and that’s why Goa Chitra is so famous among the tourists. It remains closed on Monday and the entry fee is Rs. 300.
+
+## 13. Church and Convent of Saint Cajetan
+Church and Convent of Saint Cajetan is one of the most popular churches in Goa. It was built by Order of Theatines and the main altar that you will see is of St. Cajetan. Once you visit the Church you will see many beautiful paintings on the walls. Do check them out.
+
+## 14. Dudhsagar falls
+A list of Goa tourist places will not be complete without mention of Dudhsagar falls. It is at a 3-hour distance from South Goa. This waterfall has a view that no one should ever miss. The spectacular surroundings and tranquillity that Dudhsagar has is amazing. The experience you will gain here is one of its kind.
+
+## 15. Shri Mangueshi Temple
+Mangueshi temple is visited by thousands of devotees every year. It houses an old and a very ancient Shivalinga which is said to be around 100 years old.
+
+## 16. Benaulim beach
+Have fun at Benaulim beach with your friends and family. Try some of the exciting water sports and hop onto a banana boat. This beach is the prettiest beach in Goa. Flocks of lovebirds can also be seen in abundance and sports enthusiasts never miss a chance to visit here. 
+
+## 17. Bondla Wildlife Sanctuary
+Bondla Wildlife Sanctuary is a must visit destination in Goa. It is home to a lot of tigers and bison. You can hire a safari to roam around the sanctuary. Click some amazing photos of the wildlife and let nature embrace you in her arms. You will definitely love your visit here.
+
+## 18. Ancestral Goa
+Whenever we visit a new place we try to gather as many experiences as we can and find more ways to learn about its culture and art. Well, Ancestral Goa is that park for you. Come here to take a look at the beautiful displays of Goa’s life and culture. This park will show you the rich heritage and culture of Goa.
+
+## 19. St Augustine Tower
+St Augustine Tower was once a church. After a plague the church was destroyed and now is popular as St Augustine Tower. You can come here to experience the rich Portuguese architecture. It is located near Old Goa and should be one of the must-visit destinations in Goa.
+
+## 20. Arvalam Waterfalls
+Aren’t waterfalls the best? Well, Arvalam Waterfalls is surely the best place to visit. Come here during the monsoon. You will appreciate the view more. You can go to the top by following the pathway and take a look at the inspiring beauty of nature. Once you reach the top you can also visit the Shiva temple. You can drive to Arvalam Waterfalls and park your car for free.
+
+## 21. Cabo de Rama Fort
+Cabo de Rama Fort is a less visited place in Goa, but just because it is less visited doesn’t mean you won’t visit it at all. Come here to see the ruins and click some picturesque photographs of your surroundings.
+
+## 22. Dr Salim Ali Bird Sanctuary
+Do you know that Dr Salim Ali Bird Sanctuary is the only bird sanctuary here? Now, since it’s the only one, you should definitely go and visit it. It is the home to so many different species of birds. Plus you can enjoy a nice and pleasant boat ride too.
