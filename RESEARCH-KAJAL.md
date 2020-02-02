@@ -1,3 +1,12 @@
+# **WHY VISIT GOA?**<br>
+Goa is no less than a **_paradise_** when it comes to water **_sports activities_.** 
+Goa is best known for its stunning beaches, ancient churches, Forts, local shopping markets, adventure water sports, Waterfalls, Nightlife/Beach party, sunburn Festivals that **_attract large numbers of Indian and international tourists every year._**<br>
+
+## **TOURISTS ARRIVAL IN GOA**<br>
+From 6.8 lakh domestic tourists in 1985, over 68 lakh Indians travelled to Goa in 2017. This year, the number is expected to cross 70 lakh. 
+
+![Tourists arrival in india](https://img.etimg.com/photo/msid-66899732/tourist-arrivals.jpg)
+
 # ******TOP PLACES TO VISIT IN GOA ARE:******
 There are various places to visit in Goa. Some of the very famous places are<br>
 1. ***BAGA BEACH AND BAGA NIGHT MARKET***<br>
@@ -33,7 +42,6 @@ The Aguada fort is a monument to Portuguese construction and engineering. Althou
 * This impressive church in Old Goa is one of the UNESCO World heritage sites of India.<br>
 * This is a heavily adorned and ornamental form of architecture, making the church a visual treat.<br>
 * Basilica of Bom Jesus holds the tomb and mortal remains of St. Francis Xavier, whose body was brought from China to the church after two years of his death.<br>
-![tourist arrival graph goa](https://img.etimg.com/photo/msid-66899732/tourist-arrivals.jpg)
 
 
 
