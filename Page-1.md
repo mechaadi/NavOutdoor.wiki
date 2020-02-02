@@ -9,3 +9,14 @@ As of November 2019, Goa had a total installed power generation capacity of 573.
 Goa has a well-developed social, physical and industrial infrastructure and virtual connectivity. It has an international airport that is in line with its importance as a globally-recognised leisure destination. It also has significant port infrastructure. The state has an established base for the pharmaceuticals industry and an emerging destination for knowledge-based industries such as biotechnology and IT.
 
 According to the Department for Promotion of Industry and Internal Trade (DPIIT), FDI inflows into the state of Goa, during April 2000 to June 2019, were US$ 985 million.
+
+## AVERAGE DURATION OF TOURISTS
+![](http://www.expandortravel.com/wp-content/uploads/2018/03/3.png)
+
+## Number of tourists (domestic and foreign) arriving in Goa in a particular year
+![](http://www.expandortravel.com/wp-content/uploads/2018/03/1.png)
+![](http://www.expandortravel.com/wp-content/uploads/2018/03/6.png)
+
+## Total Number of Charter Flights to Goa (During peak season)
+![](http://www.expandortravel.com/wp-content/uploads/2018/03/5.png)
+![](http://www.expandortravel.com/wp-content/uploads/2018/03/5.png)
