@@ -33,7 +33,7 @@ The Aguada fort is a monument to Portuguese construction and engineering. Althou
 * This impressive church in Old Goa is one of the UNESCO World heritage sites of India.<br>
 * This is a heavily adorned and ornamental form of architecture, making the church a visual treat.<br>
 * Basilica of Bom Jesus holds the tomb and mortal remains of St. Francis Xavier, whose body was brought from China to the church after two years of his death.<br>
-![tourist arrival graph goa](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjJpuu1y7LnAhV5zDgGHbUxC1oQjRx6BAgBEAQ&url=https%3A%2F%2Feconomictimes.indiatimes.com%2Findustry%2Fservices%2Ftravel%2Fdesi-travellers-the-factor-that-made-goa-the-hottest-vacation-destination%2Farticleshow%2F66899639.cms&psig=AOvVaw2IUdB_XlsmBSrf1rERcAAD&ust=1580723303287375)
+![tourist arrival graph goa](https://img.etimg.com/photo/msid-66899732/tourist-arrivals.jpg)
 
 
 
