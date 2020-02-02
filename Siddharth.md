@@ -1,4 +1,4 @@
-# Goa - On your Tips
+# Goa - On Your Tips
 
 Goa, when seen on the maps, might look like a tiny dot, but once you visit here you realize that it is much larger than just a small city. Goa is famous for its beaches and party life but there are a few who loves to visit Goa for its serenity and calm environment. This state has historic temples and some of the most famous churches in India.
 
