@@ -1,6 +1,7 @@
 
 ![](https://www.ibef.org/uploads/states/Goa1-sep-2019.jpg)
-![](https://www.ibef.org/uploads/states/Goa2-sep-2019.jpg)
+![](https://www.ibef.org/uploads/states/Goa2-sep-2019.jpg) 
+
 The Gross State Domestic Product of Goa at current prices increased at a Compound Annual Growth Rate (CAGR) of 9.08 per cent from 2011-12 to 2019-20. Goa’s net state domestic product (NSDP) was Rs 641.50 billion (US$ 9.95 billion) in 2017-18. Goa's economic growth is driven by the strong performance of industrial sectors such as mining, tourism and pharmaceuticals.
 
 As of November 2019, Goa had a total installed power generation capacity of 573.96 MW. Goa is also one of the few states in India to achieve 100 per cent rural electrification.
