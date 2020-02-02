@@ -2,7 +2,7 @@
 
 Goa, when seen on the maps, might look like a tiny dot, but once you visit here you realize that it is much larger than just a small city. Goa is famous for its beaches and party life but there are a few who loves to visit Goa for its serenity and calm environment. This state has historic temples and some of the most famous churches in India.
 
-Once you are here you will see that there are so many things to see and experience in Goa. Nightlife is for sure fun but the day life is equally mesmerizing. I have curated a list of 37 best Goa tourism places for you that you can visit to have a relaxing and breath-taking experience.
+Once you are here you will see that there are so many things to see and experience in Goa. Nightlife is for sure fun but the day life is equally mesmerizing. I have curated a list of 10 best Goa tourism places for you that you can visit to have a relaxing and breath-taking experience.
 
 ## 1. Fort Agauda
 Fort Agauda was built in the year 1612 and is considered to be one of the most favourite tourist attractions in Goa. Situated in North Goa, Fort Agauda welcomes a lot of visitors every year. Once you are here you will be overwhelmed by the scenic beauty. You have Tak Village hotel on the one side, whereas on the other hand, you will see the Mandovi River. As the cool and pleasant breeze starts blowing, one tends to forget everything about their worries.
